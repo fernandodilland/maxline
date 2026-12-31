@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: maxline
+abstract: "Read lines with a length limit: keep a line up to the limit, skip the rest of a longer one without storing it, say so, and go on with the next"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/maxline
+license: MIT
+version: 1.0.0
+date-released: "2026-12-30"
+references:
+  - type: book
+    title: "UNIX Network Programming, Volume 1: The Sockets Networking API"
+    authors:
+      - family-names: Stevens
+        given-names: W. Richard
+      - family-names: Fenner
+        given-names: Bill
+      - family-names: Rudoff
+        given-names: Andrew M.
+    edition: "3"
+    year: 2003
+    publisher:
+      name: Addison-Wesley
+  - type: manual
+    title: "std::io::BufRead"
+    authors:
+      - name: The Rust project
+    url: https://doc.rust-lang.org/std/io/trait.BufRead.html

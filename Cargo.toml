@@ -1,0 +1,44 @@
+[package]
+name = "maxline"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Read lines with a length limit: keep a line up to the limit, skip the rest of a longer one without storing it, say so, and go on with the next"
+authors = ["Fernando Dilland"]
+license = "MIT"
+repository = "https://github.com/fernandodilland/maxline"
+documentation = "https://docs.rs/maxline"
+readme = "README.md"
+keywords = ["lines", "read-line", "limit", "bufread", "tokio"]
+categories = ["parsing", "network-programming", "asynchronous"]
+exclude = [".github/", "docs/"]
+
+[features]
+tokio = ["dep:tokio"]
+
+[dependencies]
+memchr = "2.7"
+tokio = { version = "1", default-features = false, features = ["io-util"], optional = true }
+
+[dev-dependencies]
+anysplit = "1"
+bytes = "1"
+evenbench = "1"
+futures-core = "0.3"
+proptest = "1"
+tokio = { version = "1", features = ["io-util", "macros", "rt", "test-util", "time"] }
+tokio-util = { version = "0.7", features = ["codec"] }
+
+[[bench]]
+name = "speed"
+harness = false
+
+[package.metadata.docs.rs]
+all-features = true
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
